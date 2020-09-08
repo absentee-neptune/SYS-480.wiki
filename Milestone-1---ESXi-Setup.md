@@ -1,10 +1,10 @@
 ### IPMI and ESXi Configuration
 
-> GOALS: Accessing your server over IPMI and Installation of a HyperVisor
+> GOALS: Access SuperMicro server over IPMI and Install ESXi HyperVisor
 
 ### ISO, vSwitch, Portgroup, and VM Creation
 
-> GOALS: Routing, Virtual WAN and LAN, Installation of a Management Virtual Machine
+> GOALS: Configure Routing, Virtual WAN and LAN, and Install of a Management Virtual Machine
 
 ### Xubuntu-WAN and vyOS Configuration
 
