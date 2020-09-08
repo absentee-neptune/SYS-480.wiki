@@ -1,1 +1,4 @@
-Welcome to the SYS-480 wiki!
+# SYS-480 Tech Journal
+
+### Week 1 & 2
+* 
