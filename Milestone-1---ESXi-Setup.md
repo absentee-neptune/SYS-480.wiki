@@ -4,7 +4,7 @@
 
 ### ISO, vSwitch, Portgroup, and VM Creation
 
-> GOALS: Configure Routing, Virtual WAN and LAN, and Install of a Management Virtual Machine
+> GOALS: Configure Routing, Virtual WAN and LAN, and Install a Management VM
 
 ### Xubuntu-WAN and vyOS Configuration
 
