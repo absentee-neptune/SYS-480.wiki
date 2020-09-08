@@ -1,18 +1,13 @@
 ### IPMI and ESXi Configuration
 
-> GOALS:    
-         Access the server console via IPMI, Mount a virtual CDROM, Install ESXi 6.5x,    
-         Configure the Management Network, Access via the ESXi web interface,    
-         Configure Any Datastores available
+> GOALS: Accessing your server over IPMI and Installation of a HyperVisor
 
 ### ISO, vSwitch, Portgroup, and VM Creation
 
-> GOALS:    
-         Create a virtual 480-WAN, Create a virtual 480-LAN,    
-         Deploy cyber.local Gateway System
+> GOALS: Routing, Virtual WAN and LAN, Installation of a Management Virtual Machine
 
-### Xubuntu-WAN and VYos Configuration
+### Xubuntu-WAN and vyOS Configuration
 
-> GOALS: Deploy a WAN based virtual machine (xubuntu-wan)
+> GOALS: Configure vyOS and deploy a WAN based Virtual Machine (xubuntu-wan)
 
 ### Milestone Completion
