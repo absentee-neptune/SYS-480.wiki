@@ -1,4 +1,4 @@
-# SYS-480 Tech Journal
+# Tech Journal
 
 ## Module 1 - Bare Metal Provisioning
 
