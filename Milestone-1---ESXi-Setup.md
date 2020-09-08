@@ -4,7 +4,7 @@
          Configure the Management Network, Access via the ESXi web interface,    
          Configure Any Datastores available
 
-### ISO, vSwitch, Portgroup and First VM
+### ISO, vSwitch, Portgroup, and VM Creation
 
 > GOALS: Create a virtual 480-WAN, Create a virtual 480-LAN,    
          Deploy cyber.local Gateway System
