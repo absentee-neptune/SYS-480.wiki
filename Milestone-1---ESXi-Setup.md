@@ -12,3 +12,5 @@
 ### Xubuntu-WAN and VYos Configuration
 
 > GOALS: Deploy a WAN based virtual machine (xubuntu-wan)
+
+### Milestone Completion
