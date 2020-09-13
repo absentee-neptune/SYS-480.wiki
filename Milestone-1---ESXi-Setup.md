@@ -1,10 +1,10 @@
 **My Network Assignments**:
 * _Hypervisor_: super8
-* _IPMI_: 192.168.3.33
-* _ESXi_: 192.168.3.18
-* _vyos-480x eth0_: 192.168.3.48
-* _vyos-480x eth1_: 10.0.17.2
-* _xubuntu-wan_: 10.0.17.100
+* _IPMI_: `192.168.3.33`
+* _ESXi_: `192.168.3.18`
+* _vyos-480x eth0_: `192.168.3.48`
+* _vyos-480x eth1_: `10.0.17.2`
+* _xubuntu-wan_: `10.0.17.100`
 
 ***
 
@@ -16,9 +16,32 @@ Accessing the SuperMicro server over IPMI
 
 Installing ESXi HyperVisor
 * When logged in, under the tab Virtual Media select CD-ROM Image
-* In File Explorer navigate to the _foster-synology.cyber.local_ share Devin created
+* Pull up File Explorer to navigate to the _foster-synology.cyber.local_ share host Devin created
   * Input the foster-synology credentials to continue
-  * 
+  * Proceed through the 480-SHARE and select the VMware-VMvisor-Installer iso file and copy the path
+* Back in the CD-ROM Image menu input the appropriate information into the text boxes
+  * Don't forget to add .iso at the end of the path file
+  * Save and then mount the image
+* Under the tab Remote Control select iKVM/HTML5
+  * Select the link to launch it
+* When launched this screen should pop up:
+* Under the Power Control tab select Set Power Reset to restart the server
+  * When prompted press `F11` on the virtual keyboard to invoke the Boot Menu
+* Under the boot device menu select the _Virtual CDROM_ option to launch the ESXi installer on the server
+  * When loaded press `enter` then press `F11` on the virtual keyboard to continue through the installer
+  * A prompt will pop up to select a disk to install ESXi on, select the Micron disk then continue
+  * When prompted, then select to Install ESXi and overwrite the VMFS datastore, and continue
+  * When prompted create a root password, then continue
+  * Finally press `F11` on the virtual keyboard to install
+
+Configuring ESXi Hypervisor Network Settings
+* When the server has fully restarted select `F2` on the virtual keyboard and enter the root password
+* Select the _Configure Management Network_ option
+  * Select the _IPv4 Configuration_ option
+    * Switch the setting to Static IP and set the appropriate IPv4 Address, then press `Enter`
+  * Then select the _DNS Configuration_ option
+    * 
+
 
 
 ### ISO, vSwitch, Portgroup, and VM Creation
