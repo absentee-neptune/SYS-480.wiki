@@ -1,5 +1,5 @@
 **My Network Assignments**:
-* _Hypervisor_: super8
+* _Hypervisor_: `super8`
 * _IPMI_: `192.168.3.33`
 * _ESXi_: `192.168.3.18`
 * _vyos-480x eth0_: `192.168.3.48`
@@ -10,13 +10,13 @@
 
 ### IPMI and ESXi Configuration
 Accessing the SuperMicro server over IPMI 
-* Navigate to the login screen by inputting _https://super-ipmi8.cyber.local_ in the browser
+* Navigate to the login screen by inputting `https://super-ipmi8.cyber.local` in the browser
   * Proceed even though the connection is not private
   * Input credentials and login
 
 Installing ESXi HyperVisor
 * When logged in, under the tab Virtual Media select CD-ROM Image
-* Pull up File Explorer to navigate to the _foster-synology.cyber.local_ share host Devin created
+* Pull up File Explorer to navigate to the `foster-synology.cyber.local` share host Devin created
   * Input the foster-synology credentials to continue
   * Proceed through the 480-SHARE and select the VMware-VMvisor-Installer iso file and copy the path
 * Back in the CD-ROM Image menu input the appropriate information into the text boxes
@@ -40,9 +40,23 @@ Configuring ESXi Hypervisor Network Settings
   * Select the _IPv4 Configuration_ option
     * Switch the setting to Static IP and set the appropriate IPv4 Address, then press `Enter`
   * Then select the _DNS Configuration_ option
-    * 
+    * The DNS servers are automatically picked up
+    * Change the hostname to `super8`, then press `Enter`
+* Press `Esc` to exit the _Configure Management Network_ menu and press `Y` to apply the changes and restart the network
 
+Logging in and Setting up VMware ESXi
+* On a new tab in the browser navigate to `https://super8.cyber.local`
+  * Proceed even though the connection is not private
+  * Input ESXi root credentials and login
+* Select the Storage tab on the side
+  * Rename `datastore1` to `datastore1-super8`
+  * Select _New Datastore_
+    * Leave the default selection then press Next
+    * Name the new datastore `datastore2-super8`, then press Next
+    * Leave the default selection then press Next
+    * Review the configurations then press Finish
 
+***
 
 ### ISO, vSwitch, Portgroup, and VM Creation
 > GOALS: Configure Routing, Virtual WAN and LAN, and Install a Management VM
