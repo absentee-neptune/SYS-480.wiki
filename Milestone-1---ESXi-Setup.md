@@ -97,7 +97,7 @@
     * Select Debian GNU/Linux 10 (64-bit) for the Guest OS version
     * Press Next
   * Select `datastore2-super8` as the Storage, then press Next
-  * Customize the Settings to match this:
+  * Customize the Settings to match this:    
     <img width="684" alt="Screen Shot 2020-09-13 at 8 43 19 PM" src="https://user-images.githubusercontent.com/56193455/93032914-fa1fa700-f601-11ea-8cad-59648aff43bc.png">
     > Make sure to change the Disk Provisioning for the Hard Disk to Thin Provisioning   
     and Select vyOS for the Datastore ISO file
@@ -113,7 +113,8 @@
 * When logged in type: `install image`
   * Pick the defaults throughout
   * Choose a strong password
-  * After the installation is completed type: `reboot` to restart the machine
+  * After the installation is completed type: `reboot` to restart the machine   
+<img width="1017" alt="Screen Shot 2020-09-15 at 2 25 06 PM" src="https://user-images.githubusercontent.com/56193455/93260317-36bce100-f76f-11ea-9a74-b976384e13e3.png">
 
 **Configuring vyOS to a State to be Cloned**
 
@@ -154,6 +155,29 @@
   * `set service dns forwarding listen-address 10.0.17.2`
   * `commit`
   * `save`
+* Power down the VM
+
+**Creating xubuntu-wan VM**
+* Select the _Virtual Machine_ tab on the side
+* Select _Create/Register VM_
+  * Leave the default selection then press Next
+  * Select a name and guest OS
+    * Name the new VM `xubuntu-wan`
+    * Switch the Compatability to ESXi 6.5
+    * Select Linux for the Guest OS family
+    * Select Ubuntu Linux (64-bit) for the Guest OS version
+    * Press Next
+  * Select `datastore2-super8` as the Storage, then press Next
+  * Customize the Settings to match this:    
+    <img width="679" alt="Screen Shot 2020-09-15 at 4 13 53 PM" src="https://user-images.githubusercontent.com/56193455/93260246-1db43000-f76f-11ea-8165-f27bbd7a6fee.png">
+    > Make sure to change the Disk Provisioning for the Hard Disk to Thin Provisioning   
+    and Select vyOS for the Datastore ISO file
+  * Review the configurations then press Finish   
+<img width="941" alt="Screen Shot 2020-09-15 at 4 20 18 PM" src="https://user-images.githubusercontent.com/56193455/93260464-708de780-f76f-11ea-8f01-dee317fcbbfb.png">
+
+**Installing and Configuring Xubuntu**
+* While installing use the default settings
+
 
 
 ***
