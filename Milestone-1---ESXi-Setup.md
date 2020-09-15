@@ -94,21 +94,68 @@
     * Name the new VM `480-fw8`
     * Switch the Compatability to ESXi 6.5
     * Select Linux for the Guest OS family
-    * Select Debian GNU/Linux 9 (64-bit) for the Guest OS version
+    * Select Debian GNU/Linux 10 (64-bit) for the Guest OS version
     * Press Next
   * Select `datastore2-super8` as the Storage, then press Next
-  * Customize the Settings
-    *<img width="684" alt="Screen Shot 2020-09-13 at 8 43 19 PM" src="https://user-images.githubusercontent.com/56193455/93032914-fa1fa700-f601-11ea-8cad-59648aff43bc.png">
+  * Customize the Settings to match this:
+    <img width="684" alt="Screen Shot 2020-09-13 at 8 43 19 PM" src="https://user-images.githubusercontent.com/56193455/93032914-fa1fa700-f601-11ea-8cad-59648aff43bc.png">
     > Make sure to change the Disk Provisioning for the Hard Disk to Thin Provisioning   
     and Select vyOS for the Datastore ISO file
   * Review the configurations then press Finish
 <img width="1000" alt="Screen Shot 2020-09-13 at 9 25 42 PM" src="https://user-images.githubusercontent.com/56193455/93034346-c2b3f900-f607-11ea-9240-62a0a24b1a2b.png">
 
 **Initial vyOS Configuration**
+* Power on the VM and open it
+  * Pick the first option when the main screen pops up to install vyOS
+* After it is completed the login option should appear
+  * Both default username and password is `vyos`
+  * The password will be changed
+* When logged in type: `install image`
+  * Pick the defaults throughout
+  * Choose a strong password
+  * After the installation is completed type: `reboot` to restart the machine
+
+**Configuring vyOS to a State to be Cloned**
 
 
+
+***
 
 ### Xubuntu-WAN and vyOS Configuration
-> GOALS: Configure vyOS and deploy a WAN based Virtual Machine (xubuntu-wan)
+**Configure vyOS Network**
+* Power on the machine and login
+* Set eth0 to a Static IP Address, use the following commands:
+  * `configure`
+  * `delete interfaces ethernet eth0 address`
+  * `set interfaces ethernet eth0 address 192.168.3.48/24`
+  * `commit`
+  * `save`
+* Set eth1 to a Static IP Address, use the following commands:
+  * `set interfaces ethernet eth1 address 10.0.17.2/24`
+  * `commit`
+  * `save`
+* Set system gateway address, use the following commands:
+  * `set protocols static route 0.0.0.0/0 next-hop 192.168.3.250`
+  * `commit`
+  * `save`
+* Set DNS Servers, use the following commands:
+  * `set system name-server 192.168.4.4`
+  * `set system name-server 192.168.4.5`
+  * `commit`
+  * `save`
+* Set NAT Source address, use the following commands:
+  * `set nat source rule 1 outbound-interface eth0`
+  * `set nat source rule 1 source address 10.0.17.0/24`
+  * `set nat source rule 1 translation address masquerade`
+  * `commit`
+  * `save`
+* Set DNS listener, use the following commands:
+  * `set service dns forwarding allow-from 10.0.17.0/24`
+  * `set service dns forwarding listen-address 10.0.17.2`
+  * `commit`
+  * `save`
+
+
+***
 
 ### Milestone Completion
