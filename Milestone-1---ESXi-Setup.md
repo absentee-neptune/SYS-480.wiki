@@ -117,8 +117,19 @@
 <img width="1017" alt="Screen Shot 2020-09-15 at 2 25 06 PM" src="https://user-images.githubusercontent.com/56193455/93260317-36bce100-f76f-11ea-9a74-b976384e13e3.png">
 
 **Configuring vyOS to a State to be Cloned**
-
-
+* Log back in when the VM has restarted
+* Delete the hw-id of eth0, eth1, and eth2, using the following commands:
+  * `configure`
+  * `delete interfaces ethernet eth0 hw-id`
+  * `delete interfaces ethernet eth1 hw-id`
+  * `delete interfaces ethernet eth2 hw-id`
+  * `commit`
+  * `save`
+* Set eth0 to be DHCP, use the following commands:
+  * `set interfaces ethernet eth0 address dhcp`
+  * `commit`
+  * `save`
+* Power down the VM then take a Base snapshot
 
 ***
 
@@ -177,9 +188,32 @@
 
 **Installing and Configuring Xubuntu**
 * While installing use the default settings
+* Log in when the installation has finally completed and the VM has restarted   
+<img width="801" alt="Screen Shot 2020-09-15 at 8 24 35 PM" src="https://user-images.githubusercontent.com/56193455/93279110-6b8f5f00-f794-11ea-80ee-5751241e08f2.png">
 
+**Configuring xubuntu-wan to a State to be Cloned**
+* When logged in open the terminal
+* Install git
+  * In the terminal type `sudo apt-get install git`
+* Clone from GitHub repository
+  * In the terminal type `git clone https://github.com/gmcyber/480share`
+  * Then navigate to it
+* Run ubuntu-sealer.sh
+  * `chmod +x ubuntu-sealer.sh`
+  * `./ubuntu-sealer.sh`
+* When finished:
+  * `cd ..`
+  * `rm -rf 480share/`
+  * `shutdown -h now`
+* When completely shutdown, take a Base Snapshot of the VM
 
+**Configure xubuntu-wan Network**
+* Change the network adapter setting from VM Network to 480-WAN
+* Power on xubuntu-wan, and log in
+* Change the network settings to the following, then save:    
+<img width="801" alt="Screen Shot 2020-09-15 at 8 44 07 PM" src="https://user-images.githubusercontent.com/56193455/93279139-7ba73e80-f794-11ea-996c-3a1390e0946c.png">
 
 ***
 
 ### Milestone Completion
+
