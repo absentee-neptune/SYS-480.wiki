@@ -1,0 +1,16 @@
+### Network Architecture
+
+
+
+
+### Network Inventory
+| System | Network | IP Address | Notes |
+|---|---|---|---|
+| super-ipmi8 | FOSTER | 192.168.3.33 | Milestone 1 |
+| super8 | FOSTER | 192.168.3.18 | ESXi Server  |
+| 480-fw8 | FOSTER | 192.168.3.48 |   |
+|   | 480-WAN | 10.0.17.2 |   |
+| xubuntu-wan | 480-WAN | 10.0.17.100 |  |
+| vCenter | 480-WAN |   | Milestone 3 |
+| dc1 | 480-WAN |   | AD |
+|   |   |   |   |
