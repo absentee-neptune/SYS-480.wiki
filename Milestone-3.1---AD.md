@@ -47,7 +47,10 @@
   * `Set-Service -Name sshd -StartupType Automatic`
   * `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
   * `New-ItemProperty HKLM:\Software\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowershell\v1.0\powershell.exe" -PropertyType string -Force`
-
+* Then use the Disk Cleanup Tool to delete any temporary files that were created and create any spare space
+* Reboot the System
+* When rebooted to the desktop generalize the disk and shutdown
+* Create a Snapshot of the System called _Base_
 
 ***
 
