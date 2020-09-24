@@ -19,8 +19,8 @@
   * Select `datastore2-super8` as the Storage, then press Next
   * Customize the Settings to match this:    
     <img width="794" alt="Screen Shot 2020-09-24 at 7 32 50 AM" src="https://user-images.githubusercontent.com/56193455/94139971-8e76de80-fe38-11ea-9a33-86716b63c075.png">
-    > Make sure to change the Disk Provisioning for the Hard Disk to Thin Provisioning   
-    and Select vyOS for the Datastore ISO file
+    > Make sure to change the Disk Provisioning for the Hard Disks to Thin Provisioning   
+    and Select Windows Server for the Datastore ISO file
   * Review the configurations then press Finish
 
 **System Prepping the VM**
