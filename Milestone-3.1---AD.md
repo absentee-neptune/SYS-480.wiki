@@ -49,19 +49,36 @@
   * `New-ItemProperty HKLM:\Software\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowershell\v1.0\powershell.exe" -PropertyType string -Force`
 * Then use the Disk Cleanup Tool to delete any temporary files that were created and create any spare space
 * Reboot the System
-* When rebooted to the desktop generalize the disk and shutdown
+* When rebooted to the desktop, generalize the disk and shutdown
 * Create a Snapshot of the System called _Base_
 
 ***
 
 ### AD Configuration
 **Set-Up Server**
+* Before starting the machine again, change the network adapter to 480-WAN
+* When powered on and gone through the initial user set-up, go to server manager and do the following:
+  * Change the hostname to `dc`
+  * Change the network settings to the following:
 
-**Install Active Directory**
+* Then reboot the system
 
-**Install DHCP**
+> :bulb: The following installations and configurations can be done either through the GUI or command line   
+
+**Install Active Directory and DHCP**
+* When rebooted to the Server Manager, navigate to the upper right and press _Manager_, then _Add Roles and Features_
+* Install the Server Roles of ADDS and DHCP
+  * Install any managing tools as well
+* Reboot the system when finished
 
 **Configure Active Directory**
+* Promote the server to a Domain Controller with the domain _name.local_
+* Add a user to the AD through the Active Directory Users and Computers Manager 
+  * _name-adm_
+  * Add the user in both Administrator and DHCP Administrator security groups
+* Configure DNS
+  * Navigate to the DNS Manager
+  * Under Reverse 
 
 **Configure DHCP**
 
