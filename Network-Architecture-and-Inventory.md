@@ -1,6 +1,5 @@
 ### Network Architecture
-
-
+![Full Network Diagram-Class](https://user-images.githubusercontent.com/56193455/94095843-8c892d00-fdf0-11ea-887d-78d28e70716c.jpg)
 
 
 ### Network Inventory
