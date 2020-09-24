@@ -104,7 +104,8 @@
   * `sudo apt install remmina remmina-plugin-rdp remmina-plugin-secret`
 
 **Configuring Remmina for dc**
-
+* Open Remmina
+* Add 
 
 
 ***
