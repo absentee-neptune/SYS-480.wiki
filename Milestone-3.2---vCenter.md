@@ -15,18 +15,21 @@
 * Start xubuntu-wan
 
 **Install vCenter through xubuntu-wan**
-
+* 
 
 ***
 
 ### Configuring vCenter
 **Adding a Datastore**
-* Right-click on the domain name and click `Add Datastore`
-* 
+* Right-click on the domain name and click `New Datastore`
+* Name it `480-brianna`
+* Press Ok
 
 **Adding a Host**
 * Right-click on the datastore and click `Add Host`
-* 
+  * Enter the Hostname is `super8.cyber.local`
+  * Enter the username and password of the server
+  * Continue through the defaults until finished
 
 ***
 
