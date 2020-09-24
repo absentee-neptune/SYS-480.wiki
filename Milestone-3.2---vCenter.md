@@ -19,6 +19,21 @@
   * `cd /media/brianna/WMware\ VCSA/vcsa-ui-installer/lin64`
 * Install vCenter with the following command:
   * `./installer`
+* The installation through the UI will be done in two parts
+* Part 1
+  * Steps 1-3 will be the defaults
+  * Step 4 is the following:
+   <img width="889" alt="Screen Shot 2020-09-24 at 2 31 52 PM" src="https://user-images.githubusercontent.com/56193455/94210539-0545c300-fe9d-11ea-9fb5-0c024d0fa133.png">
+    
+  * Steps 5-6 will be the defaults
+  * For Step 7 choose `datastore1-super8` as the Datastore and select thin
+  * Step 8 is the following:
+   <img width="880" alt="Screen Shot 2020-09-24 at 2 32 40 PM" src="https://user-images.githubusercontent.com/56193455/94210605-30301700-fe9d-11ea-8a1b-86a4dc377714.png">   
+  
+  * Review the Configurations, then press Finish
+
+* Part 2:
+  * 
 
 
 ***
