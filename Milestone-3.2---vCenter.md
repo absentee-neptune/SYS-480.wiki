@@ -15,7 +15,11 @@
 * Start xubuntu-wan
 
 **Install vCenter through xubuntu-wan**
-* 
+* On the command terminal, navigate to the installation file with the following command:
+  * `cd /media/brianna/WMware\ VCSA/vcsa-ui-installer/lin64`
+* Install vCenter with the following command:
+  * `./installer`
+
 
 ***
 
