@@ -78,7 +78,13 @@
   * Add the user in both Administrator and DHCP Administrator security groups
 * Configure DNS
   * Navigate to the DNS Manager
-  * Under Reverse 
+  * Under the Reverse Lookup Zone folder in the domain, add a new zone
+    * Network ID: 10.0.17.x
+  * Add DNS A and PTR entries for the following:
+    * xubuntu-wan: 10.0.17.100
+    * 480-fw8: 10.0.17.2
+    * vcenter: 10.0.17.3
+    * A and PTR entries should already be there for dc (host) but just double check
 
 **Configure DHCP**
 
