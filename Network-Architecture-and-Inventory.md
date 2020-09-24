@@ -12,5 +12,5 @@
 |   | 480-WAN | 10.0.17.2 |   |
 | xubuntu-wan | 480-WAN | 10.0.17.100 |  |
 | vCenter | 480-WAN | 10.0.17.3 | Milestone 3 |
-| dc8 | 480-WAN | 10.0.17.4 | AD |
-| WAN DHCP | 480-WAN | 10.0.17.101-10.0.17.150 |   |
+| dc8 | 480-WAN | 10.0.17.4 | AD, DNS, DHCP |
+| WAN DHCP | 480-WAN | 10.0.17.101 - 10.0.17.150 | WAN DHCP Scope |
