@@ -59,7 +59,8 @@
 * Before starting the machine again, change the network adapter to 480-WAN
 * When powered on and gone through the initial user set-up, go to server manager and do the following:
   * Change the hostname to `dc`
-  * Change the network settings to the following:
+  * Change the network settings to the following:    
+    <img width="294" alt="Screen Shot 2020-09-24 at 10 32 52 AM" src="https://user-images.githubusercontent.com/56193455/94159386-7bbcd380-fe51-11ea-8dd0-7dc681697df8.png">
 
 * Then reboot the system
 
@@ -105,8 +106,9 @@
 
 **Configuring Remmina for dc**
 * Open Remmina
-* Add 
-
+* Add a new connection profile and enter the following information:
+    <img width="858" alt="Screen Shot 2020-09-24 at 10 29 40 AM" src="https://user-images.githubusercontent.com/56193455/94159440-8ecfa380-fe51-11ea-97a4-d6581be35e1c.png">
+* Save and exit
 
 ***
 
