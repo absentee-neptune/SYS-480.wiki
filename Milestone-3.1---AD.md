@@ -25,7 +25,23 @@
     and Select vyOS for the Datastore ISO file
   * Review the configurations then press Finish
 
-
+**System Prepping the VM**
+* Start the VM
+* Go through the standard installation
+* When arrived at the Administrator Set-up, break out the virtual keyboard and press `Ctrl`, `Shift`, `Fn`, then `F3` to skip it
+* When rebooted onto the desktop, open the command prompt and type `sconfig`
+* When in the `sconfig` terminal, do the following in order:
+  * Change the timezone to Eastern Standard Time
+  * Change the Update Settings to Manual
+  * Download and Install ALL updates until there are no more
+  * Install VMware Tools
+* Exit the Command Terminal and open Powershell
+* Create an Administrative user called _deployer_
+  * `$Password = Read-Host -AsSecureString`
+  * Enter a password
+  * `New-LocalUser "deployer" -Password $Password`
+  * `Add-LocalGroupMember -Group "Administrators" -Member "deployer"`
+* 
 
 ***
 
