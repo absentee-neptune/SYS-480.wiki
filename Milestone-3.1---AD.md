@@ -41,7 +41,13 @@
   * Enter a password
   * `New-LocalUser "deployer" -Password $Password`
   * `Add-LocalGroupMember -Group "Administrators" -Member "deployer"`
-* 
+* Enable Powershell for SSH
+  * `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+  * `Start-Service sshd`
+  * `Set-Service -Name sshd -StartupType Automatic`
+  * `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
+  * `New-ItemProperty HKLM:\Software\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowershell\v1.0\powershell.exe" -PropertyType string -Force`
+
 
 ***
 
