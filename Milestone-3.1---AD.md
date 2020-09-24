@@ -19,9 +19,9 @@
     * Select Windows Server 2016 or later (64-bit) for the Guest OS version
     * Press Next
   * Select `datastore2-super8` as the Storage, then press Next
-  * Customize the Settings to match this:
-  <img width="794" alt="Screen Shot 2020-09-24 at 7 32 50 AM" src="https://user-images.githubusercontent.com/56193455/94139971-8e76de80-fe38-11ea-9a33-86716b63c075.png">
-  > Make sure to change the Disk Provisioning for the Hard Disk to Thin Provisioning   
+  * Customize the Settings to match this:    
+    <img width="794" alt="Screen Shot 2020-09-24 at 7 32 50 AM" src="https://user-images.githubusercontent.com/56193455/94139971-8e76de80-fe38-11ea-9a33-86716b63c075.png">
+    > Make sure to change the Disk Provisioning for the Hard Disk to Thin Provisioning   
     and Select vyOS for the Datastore ISO file
   * Review the configurations then press Finish
 
