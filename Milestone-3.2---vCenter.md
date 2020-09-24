@@ -1,5 +1,3 @@
-(Page in Progress)
-
 ### Installing vCenter
 **Prepping for Installation**
 * Make sure xubuntu-wan is turned off
