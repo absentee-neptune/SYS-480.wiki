@@ -87,8 +87,11 @@
     * A and PTR entries should already be there for dc (host) but just double check
 
 **Configure DHCP**
-
-
+* Navigate to DHCP Manager
+* Create a new DHCP scope under IPv4 in the domain
+  * it will be from 10.0.17.101 to 10.0.17.150
+  * Router Address will be 10.0.17.2
+  * DNS Server will be 10.0.17.4
 
 ***
 
