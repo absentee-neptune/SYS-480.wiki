@@ -21,10 +21,12 @@
 
 ### Configuring vCenter
 **Adding a Datastore**
-
+* Right-click on the domain name and click `Add Datastore`
+* 
 
 **Adding a Host**
-
+* Right-click on the datastore and click `Add Host`
+* 
 
 ***
 
