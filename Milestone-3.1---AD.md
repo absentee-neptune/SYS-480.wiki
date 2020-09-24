@@ -1,5 +1,3 @@
-(Page in Progress)
-
 ### Windows Server Sysprep
 **Set-Up to Create**
 * Open `datastore2-super8` and select _Datastore Browser_
