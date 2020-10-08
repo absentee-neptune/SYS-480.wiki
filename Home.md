@@ -8,4 +8,4 @@
   * [[Milestone 1 - ESXi Setup]]
   * [[Milestone 3.1 - AD]]
   * [[Milestone 3.2 - vCenter]]
-  * [[Milestone 4 - Fog, Image Capture, and Deployment]]
+  * [[Milestone 4 - FOG, Image Capture, and Deployment]]
