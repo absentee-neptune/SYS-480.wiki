@@ -1,8 +1,8 @@
+**[[Home]]**
 **[[SYS480 Weekly Reflections]]**
 
 ***
 
-**[[Home]]**
 **SYS480 Tech Journal**
 * Bare Metal Provisioning
   * [[Network Architecture and Inventory]]
