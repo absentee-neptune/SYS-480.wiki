@@ -2,7 +2,7 @@
 
 ***
 
-### **[[SYS480 Tech Journal]]**
+### **SYS480 Tech Journal**
 * Bare Metal Provisioning
   * [[Network Architecture and Inventory]]
   * [[Milestone 1 - ESXi Setup]]
