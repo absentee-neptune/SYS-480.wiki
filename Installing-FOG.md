@@ -12,7 +12,7 @@
   * <img width="657" alt="Screen Shot 2020-10-11 at 9 32 20 PM" src="https://user-images.githubusercontent.com/56193455/95696578-b1abd700-0c09-11eb-85f8-6627ea5f87cd.png">
 
 **Prepping centOS for FOG**
-As a root user on centOS, do the following:
+> ❗ As a root user on centOS, do the following:
 * Create a new partition on the second HardDrive
   * `fdisk /dev/sdb` to enter harddrive settings
     * Type `n` to create a new partition
@@ -32,6 +32,9 @@ As a root user on centOS, do the following:
   * `mount -a`
 
 **Installing FOG**
+> ❗ As a sudo user on centOS, do the following:
+* Install git
+  * `sudo yum install git`
 
 
 **Setting-up FOG**
