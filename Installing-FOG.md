@@ -35,6 +35,13 @@
 > ❗ As a sudo user on centOS, do the following:
 * Install git
   * `sudo yum install git`
-
+* Make a directory for the install and change to it
+  * `mkdir foginstall`
+  * `cd foginstall/`
+* Clone the install from GitHub
+  * git clone https://github.com/fogproject/fogproject.git
+* Go to the `bin` directory of the install and run it
+  * `cd fogproject/bin/`
+  * `sudo ./installfog.sh`
 
 **Setting-up FOG**
