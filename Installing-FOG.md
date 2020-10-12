@@ -45,7 +45,7 @@
 * Clone the install from GitHub
   * git clone https://github.com/fogproject/fogproject.git
 * Change the permissions of the `/images` directory
-  * chown -R root:
+  * `chown -R root:fogproject /images`
 * Go to the `bin` directory of the install and run it
   * `cd fogproject/bin/`
   * `sudo ./installfog.sh`
@@ -57,5 +57,6 @@
 * Continue with the installation
 * When prompted, got to the browser and head to https://fog/fog/management and update the database
   * Press `Enter` in the terminal when that is finished
-
+* Navigate back to the web browser to the FOG server and log in
+  * CHANGE THE DEFAULT PASSWORD
 
