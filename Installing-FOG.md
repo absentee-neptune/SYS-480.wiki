@@ -35,6 +35,8 @@
 > ❗ As a sudo user on centOS, do the following:
 * Install git
   * `sudo yum install git`
+* Disable SELinux
+  * `seten 0`
 * Make a directory for the install and change to it
   * `mkdir foginstall`
   * `cd foginstall/`
@@ -45,3 +47,9 @@
   * `sudo ./installfog.sh`
 
 **Setting-up FOG**
+* When prompted, set up FOG with the following settings:
+  * <img width="479" alt="Screen Shot 2020-10-07 at 3 26 37 PM" src="https://user-images.githubusercontent.com/56193455/95697868-27b23d00-0c0e-11eb-8d22-632d5fd53605.png">
+  > Make sure to enable HTTPS while going through the set-up
+* Continue with the installation
+* When prompted, 
+
