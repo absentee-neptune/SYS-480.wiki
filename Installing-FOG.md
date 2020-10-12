@@ -30,6 +30,8 @@
   * `mkdir /images`
 * Then mount the directory to the new partition
   * `mount -a`
+* Add the following services to the firewall as permanent rules (you know the command to add them 😃)
+  * `ftp`, `tftp`, `https`, `mountd`, `mysql`, `nfs`, `proxy-dhcp`, `rpc-bind`, `ssh`
 
 **Installing FOG**
 > ❗ As a sudo user on centOS, do the following:
@@ -42,6 +44,8 @@
   * `cd foginstall/`
 * Clone the install from GitHub
   * git clone https://github.com/fogproject/fogproject.git
+* Change the permissions of the `/images` directory
+  * chown -R root:
 * Go to the `bin` directory of the install and run it
   * `cd fogproject/bin/`
   * `sudo ./installfog.sh`
@@ -51,5 +55,7 @@
   * <img width="479" alt="Screen Shot 2020-10-07 at 3 26 37 PM" src="https://user-images.githubusercontent.com/56193455/95697868-27b23d00-0c0e-11eb-8d22-632d5fd53605.png">
   > Make sure to enable HTTPS while going through the set-up
 * Continue with the installation
-* When prompted, 
+* When prompted, got to the browser and head to https://fog/fog/management and update the database
+  * Press `Enter` in the terminal when that is finished
+
 
