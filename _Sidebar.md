@@ -12,3 +12,4 @@
   * [[Milestone 3.2 - vCenter]]
   * [[Milestone 4 - FOG, Image Capture, and Deployment]]
 * Infrastructure as Code
+  * [[Milestone 5 - PowerCLI]]
