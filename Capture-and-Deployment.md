@@ -20,7 +20,15 @@
 * Hit `F10` to Save and Exit
 * When the VM restarts it should boot to DHCP
 * When the FOG menu shows up QUICKLY move down the selection so no automatic stuff happens
-  * Select `Quick Registration and Inventory` to capture the VM image
+  * Select `Quick Registration and Inventory`
 * When this is done it will reboot back to DHCP to the FOG menu
   * When this occurs turn off the VM
+* Navigate back to the FOG Dashboard and select `Hosts`
+  * On the sidebar select `List All Hosts`, you should see a new entry
+* Select the entry and update the Host Image to `xubuntu.20.04-f20`
+* On the Navigation Bar in the FOG Dashboard, select `Tasks`
+  * On the sidebar select `List All Hosts`, you should see an entry
+  * Select the Orange Icon on the Entry:
+    * <img width="694" alt="Screen Shot 2020-10-15 at 7 02 00 PM" src="https://user-images.githubusercontent.com/56193455/96194750-0e183a80-0f19-11eb-9110-dfaef468ec9f.png">
+  
 
