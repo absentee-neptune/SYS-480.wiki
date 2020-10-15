@@ -1,3 +1,20 @@
+### Creating cloner.ps1 in Visual Studio Code
+**Commands Used for Processes**
+* `Connect-VIServer`
+* `Get-VM`
+* `Get-VMHost`
+* `Get-Datastore`
+* `New-VM`
+* `Read-Host`
+
+**Commands Used for Formatting**
+* `Format-Table`
+* `Write-Host`
+
+**Commands Used for Error Handling**
+* `try{} catch{}`
+* `Write-Output`
+* `Break`
 
 ***
 
