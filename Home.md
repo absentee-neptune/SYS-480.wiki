@@ -11,3 +11,4 @@
   * [[Milestone 4 - FOG, Image Capture, and Deployment]]
 * Infrastructure as Code
   * [[Milestone 5 - PowerCLI]]
+  * [[Milestone 6 - Provisioning with Ansible]]
