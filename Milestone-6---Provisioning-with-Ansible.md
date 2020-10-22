@@ -8,9 +8,9 @@
 
 **Deploying fw-blue8**
 * Create a `cloner.json` file to create set data configurations for cloning a VM
-  * Here is my file: []()
+  * Here is my file: [cloner.json](https://github.com/absentee-neptune/SYS-480/blob/master/PowerCLI/cloner.json)
 * Update the `cloner.ps1` file to use the configuration file when cloning a VM
-  * Here is my file: []()
+  * Here is my file: [cloner.ps1](https://github.com/absentee-neptune/SYS-480/blob/master/PowerCLI/cloner.ps1)
 * Using the configuration file, deploy a new `vyOS` VM called `fw-blue8`
 
 ***
