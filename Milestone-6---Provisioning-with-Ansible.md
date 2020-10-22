@@ -29,11 +29,22 @@
 ***
 
 ### vyOS Configuration with Ansible
-
+* On a terminal in `xubuntu-wan`, install Ansible, SSH, and Python
+  * `sudo apt install ansible sshpass python3-paramiko`
+* Create an Ansible Playbook to deploy Network configurations for `fw-blue8`
+  * Following files were used:
+    * [ansible_provision_7.2.txt](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/ansible_provision_7.2.txt)
+    * [vyos-config.yml](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/vyos-config.yml)
+    * [config.sh.j2](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/files/vyos/config.sh.j2)
 
 ***
 
 ### vyOS DHCP Configuration with Ansible
+* Create an Ansible Playbook to deploy DHCP configurations for `fw-blue8`
+  * Following files were used:
+    * [ansible_production_7.2.txt](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/ansible_production_7.2.txt)
+    * [vyos-dhcp-config.yml](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/vyos-dhcp-config.yml)
+    * [dhcp-config.sh.j2](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/files/vyos/dhcp-config.sh.j2)
 
 ***
 
