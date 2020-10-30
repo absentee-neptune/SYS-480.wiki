@@ -1,5 +1,9 @@
 > Basically, this is the same process as 7.1, though configuring the network for an ubuntu system is completely different than centOS, so a different configuration method is needed
+
+***
+
 > Before moving on, download the ubuntu-server iso from the foster-synology share and create a base VM of the system using the same methods we have done for the other base VMs
+
 **Deploying Ubuntu 1-2**
 * Using `cloner.ps1` and `cloner.json` from Milestone 6, deploy two linked clones of ubuntu.20.04.base on the BLUE8_LAN network
 * links to files:
