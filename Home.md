@@ -12,3 +12,4 @@
 * Infrastructure as Code
   * [[Milestone 5 - PowerCLI]]
   * [[Milestone 6 - Provisioning with Ansible]]
+  * [[Milestone 7 - Set-up BLUEx Linux Servers]]
