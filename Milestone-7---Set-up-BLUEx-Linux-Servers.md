@@ -1,6 +1,6 @@
 **[[Milestone 7.1 - Ansibilizing centOS]]**
 
-**[[Milestone 7.2 - Ansibilizing Ubuntu Server]]**
+**[[Milestone 7.2 - Ansibilizing Ubuntu Servers]]**
 
 ***
 
