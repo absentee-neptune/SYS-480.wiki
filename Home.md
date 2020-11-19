@@ -14,3 +14,4 @@
   * [[Milestone 6 - Provisioning with Ansible]]
   * [[Milestone 7 - Set-up BLUEx Linux Servers]]
   * [[Milestone 8 - Set-up BLUEX.LOCAL]]
+  * [[Milesonte 9 - User Provisioning]]
