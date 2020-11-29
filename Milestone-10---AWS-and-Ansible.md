@@ -26,11 +26,14 @@
 **Ansible**
 * Create a free hostname at the following website: https://www.freenom.com/
   * Use the Public IP of the Instance when creating the DNS Records
-
+* Copy the public key of the AWS instance to it using `ssh-copy-id` to ensure password-less log-ins
+* Ping the AWS instance with the hostname, and install and start Nginx using Ansible
+  * [ansible_aws.txt](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/ansible_aws.txt)
+  * [nginx.yml](https://github.com/absentee-neptune/SYS-480/blob/master/Ansible/nginx.yml)
 
 ***
 
 ### Milestone Completion
 [Milestone Reflection]()     
 [Milestone 10 Demo - Part 1](https://drive.google.com/file/d/11wi61ZtUqWFwBQa9wW4awNC_FiFb7NnY/view?usp=sharing)     
-[Milestone 10 Demo - Part 2]()
+[Milestone 10 Demo - Part 2](https://drive.google.com/file/d/1pZRa3IOI1d5zxscZ0-BlNdAwkd6AaWMC/view)
