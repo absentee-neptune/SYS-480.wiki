@@ -24,6 +24,8 @@
 `ssh -i keyname.pem ubuntu@ec2-PublicIP.compute-1.amazonaws.com`
 
 **Ansible**
+* Create a free hostname at the following website: https://www.freenom.com/
+  * Use the Public IP of the Instance when creating the DNS Records
 
 
 ***
