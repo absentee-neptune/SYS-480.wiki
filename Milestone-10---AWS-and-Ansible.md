@@ -29,6 +29,6 @@
 ***
 
 ### Milestone Completion
-[Milestone Reflection]()
-[Milestone 10 Demo - Part 1](https://drive.google.com/file/d/11wi61ZtUqWFwBQa9wW4awNC_FiFb7NnY/view?usp=sharing)
+[Milestone Reflection]()     
+[Milestone 10 Demo - Part 1](https://drive.google.com/file/d/11wi61ZtUqWFwBQa9wW4awNC_FiFb7NnY/view?usp=sharing)     
 [Milestone 10 Demo - Part 2]()
