@@ -34,6 +34,6 @@
 ***
 
 ### Milestone Completion
-[Milestone Reflection]()     
+[Milestone Reflection](https://github.com/absentee-neptune/SYS-480/wiki/Week-10)     
 [Milestone 10 Demo - Part 1](https://drive.google.com/file/d/11wi61ZtUqWFwBQa9wW4awNC_FiFb7NnY/view?usp=sharing)     
 [Milestone 10 Demo - Part 2](https://drive.google.com/file/d/1pZRa3IOI1d5zxscZ0-BlNdAwkd6AaWMC/view)
