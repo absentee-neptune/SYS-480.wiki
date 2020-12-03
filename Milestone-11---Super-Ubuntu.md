@@ -41,8 +41,14 @@
 > Make sure the user that is using Docker is not only in the `sudo` group, but also in the `adm` and `docker` groups.
 
 **sshfs and SuperX**
-
+* Install `sshfs` on the local machine used to ssh into the remote server
+* On the remote server, clone the github repository for class and make a `docker` directory
+* On the local machine, create a folder called `super8-mount`
+  * Mount the folder to the directory on the remote server with the following command:
+    * `sshfs brianna@super8.cyber.local:SYS-480/docker super8-mount`
 
 ***
 
 ### Milestone Completion
+[]()
+[]()
