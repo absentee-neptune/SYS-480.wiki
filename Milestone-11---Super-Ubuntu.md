@@ -33,6 +33,9 @@
 * Install the Docker Engine and Compose on `superX` with the following guides:
   * https://docs.docker.com/engine/install/ubuntu/
   * https://docs.docker.com/compose/install/
+* Test installations with the following command
+  * `sudo docker run hello-world`
+
 > SOME TIPS:     
 > When installing the repo for docker, make sure to specify the `focal` install type and not the default.    
 > Make sure the user that is using Docker is not only in the `sudo` group, but also in the `adm` and `docker` groups.
