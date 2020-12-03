@@ -20,7 +20,9 @@
 **Configuring Ubuntu**
 * Once logged in, create the following file: /etc/netplan/netplan.yaml 
   * Then make sure the following information is within the file to change the networking from DHCP to Static:
+
 <img width="318" alt="Screen Shot 2020-12-02 at 8 53 04 PM" src="https://user-images.githubusercontent.com/56193455/100954572-d1150100-34e2-11eb-8435-591f9bce7ccf.png">
+
 * Change the hostname with the following command:
   * `sudo hostnamectl set-hostname super8`
 * Use the following command to apply the settings and reboot the system:
@@ -31,6 +33,9 @@
 * Install the Docker Engine and Compose on `superX` with the following guides:
   * https://docs.docker.com/engine/install/ubuntu/
   * https://docs.docker.com/compose/install/
+> SOME TIPS:     
+> When installing the repo for docker, make sure to specify the `focal` install type and not the default.    
+> Make sure the user that is using Docker is not only in the `sudo` group, but also in the `adm` and `docker` groups.
 
 **sshfs and SuperX**
 
