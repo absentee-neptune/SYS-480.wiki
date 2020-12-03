@@ -12,9 +12,9 @@
   * When prompted press `F11` on the virtual keyboard to invoke the Boot Menu
 * Under the boot device menu select the _Virtual CDROM_ option to launch the Ubuntu Server installer
   * When loaded press `Enter` through the default options to continue through the installer
-  * A prompt will pop up to select a disk to install Ubuntu on, select the Micron disk then continue
-  * When prompted, then select to Install Ubuntu and overwrite the data already on the server, and continue
-  * When prompted, select the option to have OpenSSH installed, then continue
+  * A prompt will pop up to select a disk to install Ubuntu on, select the Micron disk
+  * When prompted, then select to Install Ubuntu and overwrite the data already on the server
+  * When prompted, select the option to have OpenSSH installed
   * Finally, wait for the installation to complete
 
 **Configuring Ubuntu**
