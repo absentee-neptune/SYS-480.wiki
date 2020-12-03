@@ -11,7 +11,7 @@
 * Under the Power Control tab select Set Power Reset to restart the server
   * When prompted press `F11` on the virtual keyboard to invoke the Boot Menu
 * Under the boot device menu select the _Virtual CDROM_ option to launch the Ubuntu Server installer
-  * When loaded press `enter` through the default options to continue through the installer
+  * When loaded press `Enter` through the default options to continue through the installer
   * A prompt will pop up to select a disk to install Ubuntu on, select the Micron disk then continue
   * When prompted, then select to Install Ubuntu and overwrite the data already on the server, and continue
   * When prompted select the option to have OpenSSH installed, then continue
