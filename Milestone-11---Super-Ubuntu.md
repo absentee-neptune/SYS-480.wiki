@@ -1,8 +1,8 @@
 **Installing Ubuntu on SuperX Server**
 * When logged into the SuperMicro server, under the tab Virtual Media select CD-ROM Image
 * Pull up File Explorer to navigate to the `\\foster-synology.cyber.local` share host Devin created
-  * Input the foster-synology credentials to continue
-  * Proceed through the 480-SHARE and select the Unbuntu 20.10 Server iso file and copy the path
+  * Input the `foster-synology` credentials to continue
+  * Proceed through the `480-SHARE` and select the Unbuntu 20.10 Server .iso file and copy the path
 * Back in the CD-ROM Image menu input the appropriate information into the text boxes
   * Don't forget to add .iso at the end of the path file
   * Save and then mount the image
