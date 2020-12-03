@@ -16,3 +16,5 @@
   * [[Milestone 8 - Set-up BLUEX.LOCAL]]
   * [[Milestone 9 - User Provisioning]]
   * [[Milestone 10 - AWS and Ansible]]
+* DevOps
+  * [[Milestone 11 - Super Ubuntu]]
