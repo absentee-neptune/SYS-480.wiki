@@ -1,8 +1,30 @@
 **Installing Ubuntu on SuperX Server**
+* When logged into the SuperMicro server, under the tab Virtual Media select CD-ROM Image
+* Pull up File Explorer to navigate to the `\\foster-synology.cyber.local` share host Devin created
+  * Input the foster-synology credentials to continue
+  * Proceed through the 480-SHARE and select the Unbuntu 20.10 Server iso file and copy the path
+* Back in the CD-ROM Image menu input the appropriate information into the text boxes
+  * Don't forget to add .iso at the end of the path file
+  * Save and then mount the image
+* Under the tab Remote Control select iKVM/HTML5
+  * Select the link to launch it
+* Under the Power Control tab select Set Power Reset to restart the server
+  * When prompted press `F11` on the virtual keyboard to invoke the Boot Menu
+* Under the boot device menu select the _Virtual CDROM_ option to launch the Ubuntu Server installer
+  * When loaded press `enter` through the default options to continue through the installer
+  * A prompt will pop up to select a disk to install Ubuntu on, select the Micron disk then continue
+  * When prompted, then select to Install Ubuntu and overwrite the data already on the server, and continue
+  * When prompted select the option to have OpenSSH installed, then continue
+  * Finally, wait for the installation to complete
 
 **SSH Connectivity to SuperX**
 
+
 **Installing Docker**
+* Install the Docker Engine and Compose on `superX` with the following guides:
+  * https://docs.docker.com/engine/install/ubuntu/
+  * https://docs.docker.com/compose/install/
+
 
 **sshfs and SuperX**
 
