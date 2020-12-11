@@ -18,3 +18,4 @@
   * [[Milestone 10 - AWS and Ansible]]
 * DevOps
   * [[Milestone 11 - Super Ubuntu]]
+  * [[Milestone 12 - Docker]]
