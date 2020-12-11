@@ -27,7 +27,10 @@
   * `docker network disconnect NETWORK CONTAINER-NAME`
 
 ### docker-compose
-* 
+* To run a docker-compose file:
+  * `docker-compose up -d`
+* To stop a docker-compose file:
+  * `docker-compose down`
 * Files used:
   * [docker-compose.yml](https://github.com/absentee-neptune/SYS-480/blob/master/docker/docker-compose.yml)
 
