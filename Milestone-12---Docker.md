@@ -37,7 +37,7 @@
 ***
 
 ### Milestone Completion
-[Weekly Reflection]()
+[Weekly Reflection](https://github.com/absentee-neptune/SYS-480/wiki/Week-12)
 
 [Milestone Demo - Part 1](https://drive.google.com/file/d/1nEnZOdkPbhDAnb5IJLde0nW2MhDSiRMt/view?usp=sharing)
 
