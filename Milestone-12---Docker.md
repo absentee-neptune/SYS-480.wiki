@@ -41,6 +41,6 @@
 
 [Milestone Demo - Part 1](https://drive.google.com/file/d/1nEnZOdkPbhDAnb5IJLde0nW2MhDSiRMt/view?usp=sharing)
 
-[Milestone Demo - Part 2](https://drive.google.com/file/d/1nEnZOdkPbhDAnb5IJLde0nW2MhDSiRMt/view?usp=sharing)
+[Milestone Demo - Part 2](https://drive.google.com/file/d/1NEwpQxHcY7p3V_-jVPxTWOFkncFQ0CH9/view?usp=sharing)
 
-[Milestone Demo - Part 3](https://drive.google.com/file/d/1nEnZOdkPbhDAnb5IJLde0nW2MhDSiRMt/view?usp=sharing)
+[Milestone Demo - Part 3](https://drive.google.com/file/d/1gTUMHLo3QVzjvQNrPAioVPh7qPFCnfFZ/view?usp=sharing)
