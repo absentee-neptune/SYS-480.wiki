@@ -10,5 +10,5 @@ Files Used:
 
 **Milestone Completion**
 
-[Weekly Reflection]()   
+[Weekly Reflection](https://github.com/absentee-neptune/SYS-480/wiki/Week-13)   
 [Milestone 13 Demo](https://drive.google.com/file/d/1m797cXzRKRtfexNTcITQN0IgYjKIzns4/view)
